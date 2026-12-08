@@ -1,4 +1,4 @@
-LEETCODE PROBLEMS
+LEETCODE
 # Two Sum
 
 - LeetCode: https://leetcode.com/problems/two-sum/
